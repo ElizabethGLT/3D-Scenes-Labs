@@ -1,0 +1,31 @@
+{
+  "input": {
+    "file_name": "DepthMap_1.dat"
+  },
+  "output": {
+    "file_prefix": "variant1",
+    "formats": "stl,obj,ply"
+  },
+  "image": {
+    "width": 1200,
+    "height": 900
+  },
+  "camera": {
+    "rotation_x": -25,
+    "rotation_y": 0,
+    "rotation_z": 0
+  },
+  "light": {
+    "x": 0.3,
+    "y": -0.4,
+    "z": 1.0
+  },
+  "reflection_model": {
+    "ambient": 0.18,
+    "diffuse": 0.78,
+    "specular": 0.65,
+    "shininess": 40,
+    "roughness": 0.35,
+    "fresnel": 0.04
+  }
+}
